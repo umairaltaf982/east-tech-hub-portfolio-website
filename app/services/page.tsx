@@ -8,7 +8,7 @@ import { Cta, TechRail } from '@/components/Sections';
 import { altFor } from '@/lib/image-alt';
 
 export const metadata: Metadata = {
-  title: 'Six Departments, One Operations Partner',
+  title: 'Seven Departments, One Operations Partner',
   description:
     'Software development, Meta and Google Ads, SEO and Shopify, US truck dispatching, freight factoring, UK taxi dispatch and Amazon marketplace operations.',
 };
@@ -19,7 +19,7 @@ export default function ServicesPage() {
       <section className="page-hero">
         <div className="container">
           <span className="eyebrow">Services</span>
-          <h1>Six departments</h1>
+          <h1>Seven departments</h1>
           <p className="lede">
             Software development is our largest department — web apps, mobile apps and custom software across the
             full stack, with SEO and Meta ads alongside. The other three are staffed desks, each with its own lead,

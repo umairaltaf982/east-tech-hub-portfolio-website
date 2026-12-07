@@ -58,7 +58,7 @@ export default function HomePage() {
         <div className="container">
           <div className="section-head reveal">
             <span className="eyebrow">Departments</span>
-            <h2>Six departments, each led by a person you will actually meet</h2>
+            <h2>Seven departments, each led by a person you will actually meet</h2>
             <p>
               Every department runs to a written runbook you sign off before anything goes live, has its own
               shift pattern, and reports on the same numbers every Monday.

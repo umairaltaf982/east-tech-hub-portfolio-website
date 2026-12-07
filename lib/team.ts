@@ -23,13 +23,13 @@ export const team: Member[] = [
     department: 'Executive',
     initials: 'MA',
     gradient: ['#2E6BD6', '#16305C'],
-    short: 'Sets direction across the six departments and owns client relationships at board level.',
+    short: 'Sets direction across the seven departments and owns client relationships at board level.',
     photo: '/images/team/muhammad-abdullah.jpg',
     since: '2021',
     hours: 'UK & US hours',
     bio: [
       'Abdullah founded East Tech Hub in 2021 after three years running operations for a UK private-hire group. He started the company with a single overnight dispatch desk and the conviction that outsourcing fails when nobody writes anything down.',
-      'He now sets direction across all six departments, holds the commercial relationships with our factoring partners and the larger UK operators, and still reads every runbook before a new account goes live.',
+      'He now sets direction across all seven departments, holds the commercial relationships with our factoring partners and the larger UK operators, and still reads every runbook before a new account goes live.',
     ],
     owns: [
       'Company strategy and department structure',
@@ -56,7 +56,7 @@ export const team: Member[] = [
     hours: 'UK hours',
     bio: [
       'Abid runs the company day to day. He is the person who decides whether a desk can genuinely be staffed for the hours a client is asking about, and he would rather turn work away than start a rota the team cannot hold.',
-      'He owns commercial terms, capacity planning across the six departments, and the monthly review that every client account goes through.',
+      'He owns commercial terms, capacity planning across the seven departments, and the monthly review that every client account goes through.',
       'He also runs the Meta advertising and Shopify side of the growth department himself — campaign strategy, creative direction and the storefront work behind it — because it is the part of the business he came up through and he would rather stay close to the numbers than read them in a report.',
     ],
     owns: [

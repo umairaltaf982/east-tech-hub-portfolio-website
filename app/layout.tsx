@@ -25,14 +25,14 @@ export const metadata: Metadata = {
     template: '%s | East Tech Hub',
   },
   description:
-    'Software development, Meta and Google Ads, SEO, Shopify, 24/7 US truck dispatching and UK taxi dispatch — run from Lahore for clients in six countries.',
+    'Software development, Meta and Google Ads, SEO, Shopify, 24/7 US truck dispatching, UK taxi dispatch and auto insurance lead generation for US brokers — run from Lahore for clients in six countries.',
   alternates: { canonical: './' },
   keywords: [
     'software development company Lahore', 'custom software development', 'web application development',
     'mobile app development', 'Django development', 'Python development', 'React development',
     'Next.js development', 'Node.js development', 'Laravel development', 'React Native app development',
     'Flutter app development', 'API development', 'local SEO', 'Meta ads management', 'Google Ads management',
-    'truck dispatch services', 'truck dispatching company', 'owner operator dispatch', 'load board dispatching',
+    'auto insurance leads', 'insurance broker lead generation', 'live transfer insurance leads', 'truck dispatch services', 'truck dispatching company', 'owner operator dispatch', 'load board dispatching',
     'freight rate negotiation', 'freight factoring', 'taxi dispatch outsourcing', 'remote dispatch UK',
     'Meta Ads agency', 'Facebook Ads management', 'Shopify development', 'Shopify store setup',
     'Amazon PPC management', 'Cordic', 'Autocab', 'Cab9',
