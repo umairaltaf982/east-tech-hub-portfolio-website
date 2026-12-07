@@ -5,7 +5,7 @@ export type Service = {
   seoTitle: string;
   seoDescription: string;
   region: string;
-  icon: 'factoring' | 'dispatch' | 'web' | 'ecommerce' | 'truck' | 'growth';
+  icon: 'factoring' | 'dispatch' | 'web' | 'ecommerce' | 'truck' | 'growth' | 'insurance';
   image: string;
   tagline: string;
   intro: string;
@@ -309,6 +309,65 @@ export const services: Service[] = [
       { q: 'Do we have to change our dispatch software?', a: 'No. We log into yours. We are experienced on Cordic, Autocab, Cab9 and iCabbi, and we can learn another system during the shadowing period if you use something else.' },
       { q: 'How do you handle a driver refusing a job?', a: 'However your runbook says. Most operators have us log it, reallocate immediately, and flag repeat refusals in the weekly report rather than argue on the radio at 2am.' },
       { q: 'Can we start with nights only?', a: 'That is how most operators start, and it is the window where outsourcing pays for itself fastest. You can extend to full 24/7 later with a month of notice.' },
+    ],
+  },
+  {
+    slug: 'auto-insurance',
+    seoTitle: 'Auto Insurance Lead Generation for US Brokers',
+    seoDescription:
+      'Qualified auto insurance leads, live call transfers and booked callbacks for US insurance brokers, with driver, vehicle and coverage details captured up front.',
+    name: 'Auto insurance lead generation',
+    short: 'Qualified auto leads, live transfers and callbacks for US insurance brokers.',
+    region: 'United States · Broker lead generation',
+    icon: 'insurance',
+    image: '/images/support.jpg',
+    tagline: 'Qualified auto insurance prospects, delivered to your desk ready to quote.',
+    intro:
+      'We generate qualified auto insurance leads for US insurance brokers. Our team speaks to drivers who are shopping for cover, confirms they are genuinely in the market, and captures what a broker needs to quote: the vehicle, its year, make and model, how it is used, the drivers on the policy, current cover and the coverage they want. Each prospect then reaches you the way you prefer: as a live call transfer while the customer is still on the line, as a booked callback with one of your licensed agents, or as a complete lead record. You place the customer with whichever carrier fits best. Muhammad Abdullah leads this department personally.',
+    highlights: [
+      'Qualified leads with vehicle, driver and coverage details',
+      'Live call transfers straight to your licensed agents',
+      'Booked callbacks at a time the customer has agreed',
+    ],
+    leads: [
+      { name: 'Muhammad Abdullah', slug: 'muhammad-abdullah', covers: 'Broker partnerships, lead quality and the calling team' },
+    ],
+    stats: [
+      { value: 'US only', label: 'Drivers in the states you are licensed for' },
+      { value: 'Live', label: 'Warm transfers while the customer is on the line' },
+      { value: 'Exclusive', label: 'Each lead goes to one broker, not resold' },
+      { value: 'Weekly', label: 'Lead volume and quality report' },
+    ],
+    offerings: [
+      { title: 'Qualified auto leads', body: 'Every lead is a real conversation with a driver who wants a quote. We confirm they are in the market, in a state you write in, and reachable, then pass on a complete record rather than a name and a phone number.' },
+      { title: 'Vehicle & coverage details', body: 'Year, make, model and use of each car, the drivers on the policy, current carrier and renewal date, and the coverage the customer is asking for — liability only, full coverage or commercial auto — captured before the lead reaches you.' },
+      { title: 'Live call transfers', body: 'When a customer is ready to talk, we introduce them and transfer the call to your licensed agent there and then, with the key details passed across so nobody has to repeat themselves.' },
+      { title: 'Booked callbacks', body: 'If the customer prefers a call later, we book it at a time they have agreed and hand it to your team with the full record, so your agent rings a prospect who is expecting them.' },
+      { title: 'Filtered to your criteria', body: 'States, vehicle types, coverage types, driving history and business hours set by you. Leads outside your criteria are not sent, so your agents spend their time on prospects they can place.' },
+      { title: 'You place the policy', body: 'We do not quote, advise or bind. Your licensed agents take it from the transfer or callback and route each customer to whichever of your carriers suits their vehicle and needs.' },
+    ],
+    included: [
+      'A calling team trained on your criteria and your carriers’ appetite',
+      'Vehicle, driver and coverage details on every lead',
+      'Live transfers during your agents’ working hours',
+      'Callbacks booked at a time the customer agreed to',
+      'Exclusive leads, never resold to another broker',
+      'Only states and coverage types you can write',
+      'Muhammad Abdullah as your named department lead',
+      'Weekly report: leads sent, transfers, callbacks and feedback',
+    ],
+    process: [
+      { title: 'Agree your criteria', body: 'States you are licensed in, vehicle and coverage types you want, hours your agents can take transfers and how you want leads delivered. We write it down so every caller works to the same rules.' },
+      { title: 'Set up delivery', body: 'Transfer numbers, callback calendar and lead format agreed and tested, whether that is your CRM, a shared sheet or email.' },
+      { title: 'Pilot volume', body: 'We start with a modest daily volume. You tell us which leads were good and which were not, and we tighten the qualifying questions each week.' },
+      { title: 'Scale up', body: 'Once quality is where you want it, volume goes up. Muhammad Abdullah reviews results with you monthly.' },
+    ],
+    faqs: [
+      { q: 'Are you an insurance agency?', a: 'No. We are a lead generation partner. We find and qualify drivers who want auto insurance and pass them to you. Quoting, advice and binding stay with your licensed agents, and you choose which carrier each customer goes to.' },
+      { q: 'What details come with each lead?', a: 'Name, contact details and state, plus each vehicle’s year, make, model and use, the drivers on the policy, their current carrier and renewal date, and the coverage they are looking for.' },
+      { q: 'Can we choose between live transfers and callbacks?', a: 'Yes. Most brokers take live transfers during office hours and booked callbacks outside them. You can change the mix at any time.' },
+      { q: 'Are the leads exclusive?', a: 'Yes. A lead we generate for you goes to you only. It is not shared or resold to other brokers.' },
+      { q: 'Who do we deal with?', a: 'Muhammad Abdullah leads this department himself. You speak to him about criteria, quality and volume directly.' },
     ],
   },
   {

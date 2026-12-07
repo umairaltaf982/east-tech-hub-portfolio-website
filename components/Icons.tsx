@@ -79,6 +79,10 @@ export function TrendUp(p: P) {
   return <svg viewBox="0 0 24 24" {...S} strokeWidth={1.7} aria-hidden="true" {...p}><path d="M3 20V4" /><path d="M3 20h18" /><path d="m6.5 15.5 4-4.5 3.2 3 5.3-6.2" /><path d="M14.8 7.8h4.2V12" /></svg>;
 }
 
+export function CarShield(p: P) {
+  return <svg viewBox="0 0 24 24" {...S} strokeWidth={1.7} aria-hidden="true" {...p}><path d="M12 2.8 5 5.6v5.2c0 4.4 3 7.9 7 9.6 4-1.7 7-5.2 7-9.6V5.6z" /><path d="M8.4 13.2 9.3 10.6a1.2 1.2 0 0 1 1.1-.8h3.2a1.2 1.2 0 0 1 1.1.8l.9 2.6" /><path d="M8 13.2h8v2H8z" /></svg>;
+}
+
 export const serviceIcon: Record<string, ComponentType<P>> = {
   factoring: Banknote,
   truck: Truck,
@@ -86,4 +90,5 @@ export const serviceIcon: Record<string, ComponentType<P>> = {
   web: Code,
   growth: TrendUp,
   ecommerce: Cart,
+  insurance: CarShield,
 };

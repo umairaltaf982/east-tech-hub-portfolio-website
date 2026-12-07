@@ -8,7 +8,7 @@ import { Cta } from '@/components/Sections';
 export const metadata: Metadata = {
   title: 'Meet the Team Running Your Account',
   description:
-    'The people who lead our six departments: what each of them owns, which desk they would run for you, and how to reach them directly.',
+    'The people who lead our seven departments: what each of them owns, which desk they would run for you, and how to reach them directly.',
 };
 
 export default function TeamPage() {

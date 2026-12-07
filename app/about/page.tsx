@@ -40,7 +40,7 @@ export default function AboutPage() {
           <h1>An operations floor, not an agency</h1>
           <p className="lede">
             East Tech Hub started in 2021 with one dispatch desk and three people on a night rota. Five years on we
-            run six departments from Lahore for clients in {site.countries.length} countries — and the night rota is
+            run seven departments from Lahore for clients in {site.countries.length} countries — and the night rota is
             still the part we are proudest of.
           </p>
         </div>
@@ -134,7 +134,7 @@ export default function AboutPage() {
       <div className="section-tight"><TrustStrip /></div>
       <div style={{ paddingBottom: '1rem' }}>
         <Cta title="Meet the people who would run your account"
-             body="Named leads across six departments. You will speak to the one who owns your desk before you sign anything."
+             body="Named leads across seven departments. You will speak to the one who owns your desk before you sign anything."
              primary={{ href: '/team', label: 'See the team' }}
              secondary={{ href: '/schedule', label: 'Schedule a call' }} />
       </div>
